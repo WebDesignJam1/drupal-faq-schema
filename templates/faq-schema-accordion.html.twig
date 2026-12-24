@@ -1,0 +1,18 @@
+{#
+/**
+ * @file
+ * FAQ accordion.
+ *
+ * Available variables:
+ * - items: List of questions, each with "question" and "answer".
+ * - open_first: Whether the first question is open.
+ */
+#}
+<div class="faq-accordion">
+  {% for item in items %}
+    <details class="faq-accordion__item"{{ loop.first and open_first ? ' open' }}>
+      <summary class="faq-accordion__question">{{ item.question }}</summary>
+      <div class="faq-accordion__answer">{{ item.answer|nl2br }}</div>
+    </details>
+  {% endfor %}
+</div>
