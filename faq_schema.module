@@ -1,0 +1,22 @@
+<?php
+
+/**
+ * @file
+ * Theme hook for the FAQ Schema module.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_theme().
+ */
+function faq_schema_theme(): array {
+  return [
+    'faq_schema_accordion' => [
+      'variables' => [
+        'items' => [],
+        'open_first' => FALSE,
+      ],
+    ],
+  ];
+}
