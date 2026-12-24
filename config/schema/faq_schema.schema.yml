@@ -1,0 +1,23 @@
+block.settings.faq_schema_accordion:
+  type: block_settings
+  label: 'FAQ accordion'
+  mapping:
+    items:
+      type: sequence
+      label: 'Questions'
+      sequence:
+        type: mapping
+        label: 'Question and answer'
+        mapping:
+          question:
+            type: label
+            label: 'Question'
+          answer:
+            type: text
+            label: 'Answer'
+    open_first:
+      type: boolean
+      label: 'Open the first question'
+    add_schema:
+      type: boolean
+      label: 'Add structured data'
